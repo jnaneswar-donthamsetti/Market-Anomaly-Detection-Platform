@@ -1,0 +1,11 @@
+Check,Status,Details
+Raw dataset loaded,PASS,10000 records
+Cleaned dataset loaded,PASS,10000 records
+Required columns,PASS,Required columns checked
+Missing values,PASS,0 missing values
+Duplicate transactions,PASS,0 duplicates
+Positive price and quantity,PASS,0 invalid records
+Anomaly labels,PASS,Labels must be 0 or 1
+Engineered features,PASS,Missing features: []
+Feature values are finite,PASS,No infinite or invalid numeric feature values
+Statistical baseline results,PASS,Missing columns: []

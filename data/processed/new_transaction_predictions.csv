@@ -1,0 +1,2 @@
+transaction_id,timestamp,symbol,trader_id,side,price,quantity,transaction_value,logistic_regression,random_forest,isolation_forest,one_class_svm,lof,anomaly_votes,final_prediction,final_status
+10001,2026-12-15 14:30,HDFCBANK,1062,BUY,966.14,165,159413.1,0,0,0,0,0,0,0,NORMAL

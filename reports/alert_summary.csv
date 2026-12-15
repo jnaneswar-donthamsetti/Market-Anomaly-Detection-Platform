@@ -1,0 +1,3 @@
+alert_category,total_alerts,average_risk_score
+CRITICAL,247,85.26842105263158
+HIGH,161,61.035403726708076
