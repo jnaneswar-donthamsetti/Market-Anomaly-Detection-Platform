@@ -372,8 +372,4 @@ The new transaction prediction prototype uses historical reference averages and 
 - Production database integration
 - Deployment to a cloud platform
 
-## Author
-
-**M.Sc. Computer Science Graduate**
-
 Project: Market Anomaly Detection and Surveillance Platform
